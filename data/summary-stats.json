@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-18T20:24:24Z",
+  "source_url": "https://climbdr.com/directories",
+  "methodology_url": "https://climbdr.com/blog/1500-saas-directories-dofollow-study-2026",
+  "authority_metric": "Authority Score (DataForSEO)",
+  "total_active_directories": 1500,
+  "verified_dofollow_count": 246,
+  "verified_dofollow_pct": 16.4,
+  "dataforseo_enriched_count": 1496,
+  "avg_authority_score": 15.9,
+  "max_authority_score": 92.6,
+  "no_account_required_count": 1194,
+  "auto_otp_email_count": 213,
+  "niches": {
+    "saas": 771,
+    "startup": 768,
+    "developer": 725,
+    "ai": 708,
+    "agents": 229,
+    "mcp": 117
+  },
+  "founder_deployments": [
+    {
+      "domain": "voicefleet.ai",
+      "niche": "Voice AI SaaS",
+      "accepted": 1254,
+      "live_public": 366,
+      "verified_dofollow": 193,
+      "authority_score_dataforseo": 36
+    },
+    {
+      "domain": "reeling.app",
+      "niche": "Video AI Platform",
+      "accepted": 1352,
+      "live_public": 363,
+      "verified_dofollow": 203,
+      "authority_score_dataforseo": 35
+    },
+    {
+      "domain": "unrust.dev",
+      "niche": "DevTools / Rust OSS",
+      "accepted": 711,
+      "live_public": 254,
+      "verified_dofollow": 134,
+      "authority_score_dataforseo": 29
+    },
+    {
+      "domain": "therefor.us",
+      "niche": "Startup Platform",
+      "accepted": 987,
+      "live_public": 245,
+      "verified_dofollow": 113,
+      "authority_score_dataforseo": 29
+    }
+  ]
+}

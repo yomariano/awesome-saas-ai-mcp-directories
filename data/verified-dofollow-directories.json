@@ -1,0 +1,4373 @@
+[
+  {
+    "domain": "gumroad.com",
+    "display_name": "https://gumroad.com",
+    "submit_url": "https://gumroad.com/pricing",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 63.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "modelcontextprotocol.io",
+    "display_name": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+    "submit_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 59.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "saashub.com",
+    "display_name": "SaaSHub",
+    "submit_url": "https://www.saashub.com/services/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 58.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "registry.modelcontextprotocol.io",
+    "display_name": "Official MCP Registry",
+    "submit_url": "https://registry.modelcontextprotocol.io/",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 57.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "beacons.ai",
+    "display_name": "Beacons",
+    "submit_url": "https://beacons.ai/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 55.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "posteezy.com",
+    "display_name": "Posteezy | Post & Share with No Login",
+    "submit_url": "https://posteezy.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 54.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "bio.site",
+    "display_name": "Bio Sites",
+    "submit_url": "https://bio.site/biosites",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 54.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "site123.com",
+    "display_name": "site123.com",
+    "submit_url": "https://www.site123.com/pricing",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 50.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "linkcentre.com",
+    "display_name": "LinkCentre - Web Directory Since 1996",
+    "submit_url": "https://www.linkcentre.com/addurl/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 46.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "trylaunch.ai",
+    "display_name": "Launch (TryLaunch)",
+    "submit_url": "https://trylaunch.ai",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 45.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "viberank.dev",
+    "display_name": "Viberank: Submit Your App & Boost Its Visibility Today",
+    "submit_url": "https://viberank.dev/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 43.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchfree.io",
+    "display_name": "LaunchFree.io \u2014 Free Product Launch Directory",
+    "submit_url": "https://launchfree.io/submit.html",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 42.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "libhunt.com",
+    "display_name": "LibHunt - Trending open-source projects and their alternatives",
+    "submit_url": "https://www.libhunt.com/",
+    "supported_niches": [
+      "developer"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 40.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "listedstartups.com",
+    "display_name": "Listed Startups \u00b7 Open directory of companies, products, accelerators, programs,",
+    "submit_url": "https://listedstartups.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 40.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentlocker.ai",
+    "display_name": "AgentLocker",
+    "submit_url": "https://agentlocker.ai/submit-your-tool",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 39.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "develif.com",
+    "display_name": "DevElif",
+    "submit_url": "https://develif.com/add",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 39.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indielogs.com",
+    "display_name": "IndieLogs Instant SaaS Showcase",
+    "submit_url": "https://www.indielogs.com/auth",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 39.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "nothumansearch.ai",
+    "display_name": "Not Human Search \u2014 Is Your Site Visible to AI Agents? Agent-Readiness Search & S",
+    "submit_url": "https://nothumansearch.ai/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 38.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "2ai.tools",
+    "display_name": "2AI Tools \u2014 AI \u5de5\u5177\u5bfc\u822a | AI \u5bfc\u822a\u7ad9 | \u9009 AI \u5de5\u5177\uff0c\u4e0a 2AI",
+    "submit_url": "https://2ai.tools/submit-tool",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 38.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "azn8.com",
+    "display_name": "Sign up | AZN8",
+    "submit_url": "https://azn8.com/submit",
+    "supported_niches": [
+      "ai",
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 37.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "claudeai.directory",
+    "display_name": "claudeai.directory",
+    "submit_url": "https://www.claudeai.directory/launches/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 36.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "thelist.design",
+    "display_name": "The List - AI Tools for Designers",
+    "submit_url": "https://thelist.design/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 36.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "we.directory",
+    "display_name": "we.directory",
+    "submit_url": "https://we.directory/",
+    "supported_niches": [
+      "design"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 36.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "buildpublic.cc",
+    "display_name": "Submit your product URL and publish everywhere | Buildpublic",
+    "submit_url": "https://buildpublic.cc/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 34.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "tryrocket.ai",
+    "display_name": "Rocket \u2014 The open app platform",
+    "submit_url": "https://tryrocket.ai/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 34.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ithub.directory",
+    "display_name": "iThub - IT and AI tools directory",
+    "submit_url": "https://www.ithub.directory/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 34.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "allmcpservers.com",
+    "display_name": "All MCP Servers Directory (57,000+) | allMCPservers",
+    "submit_url": "https://www.allmcpservers.com/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 33.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "bioup.me",
+    "display_name": "Link-in-bio gratuit (FR) + QR codes & liens courts - BioUp.me",
+    "submit_url": "https://bioup.me/projects/new",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 33.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibecafe.ai",
+    "display_name": "\u53d1\u5e03\u4f5c\u54c1 | VibeCaf\u00e9",
+    "submit_url": "https://vibecafe.ai/products/new",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 33.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitoolscapital.com",
+    "display_name": "AI Tools Capital \u2014 The Live Leaderboard for AI Tools (2026)",
+    "submit_url": "https://aitoolscapital.com/submit-tool",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 33.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "addonbiz.com",
+    "display_name": "addonbiz.com",
+    "submit_url": "https://www.addonbiz.com/write-for-us/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 32.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "whatlaunched.today",
+    "display_name": "What Launched Today",
+    "submit_url": "https://whatlaunched.today",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 32.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ramen.tools",
+    "display_name": "ramen.tools - See what tools 6000+ makers are using",
+    "submit_url": "https://ramen.tools",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 31.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agents.net",
+    "display_name": "Vend API Merchant \u2014 Developer Tools Agent | Agents.NET",
+    "submit_url": "https://agents.net/directory/244",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 31.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "webapps.directory",
+    "display_name": "Submit a web app \u2014 free or Fast-Track \u2014 Web Apps Directory",
+    "submit_url": "https://webapps.directory/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 31.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "sideprojects.net",
+    "display_name": "SideProjects",
+    "submit_url": "https://sideprojects.net/projects/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 31.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "coderlegion.com",
+    "display_name": "Recent posts - Coder Legion",
+    "submit_url": "https://coderlegion.com/launches",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 30.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "dirs.cc",
+    "display_name": "Discover Best Tools, Products and Websites - Dirs.cc",
+    "submit_url": "https://dirs.cc/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 30.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "freewebmarks.com",
+    "display_name": "Best Social Bookmarking Sites 2021",
+    "submit_url": "https://freewebmarks.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 30.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "pwamart.com",
+    "display_name": "pwamart: the app store for web apps",
+    "submit_url": "https://pwamart.com/",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 30.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "businessmcp.com",
+    "display_name": "AI Marketing & Sales Automation Platform \u2014 BusinessMCP",
+    "submit_url": "https://businessmcp.com/mcp-servers/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 30.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "dealmyapp.com",
+    "display_name": "DealMyApp \u2014 Discover, showcase, sell, and deal indie apps",
+    "submit_url": "https://dealmyapp.com/quicklist",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 30.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "seodatapulse.com",
+    "display_name": "Discover Tools, Apps & Digital Projects | SEODataPulse",
+    "submit_url": "https://seodatapulse.com/submit/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 30.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "bestaidirectory.com",
+    "display_name": "Best AI Directory - Search for AI Apps, Tools & Services. Add your artificia",
+    "submit_url": "https://bestaidirectory.com/",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 29.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "pwa.directory",
+    "display_name": "Submit your PWA \u2014 free or Fast-Track review \u2014 PWA Directory",
+    "submit_url": "https://pwa.directory/submit",
+    "supported_niches": [
+      "developer"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 29.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "allbizlisting.com",
+    "display_name": "Discover & Grow with Global Business Listings | Allbiz Listing",
+    "submit_url": "https://allbizlisting.com/add",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 29.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "maarket.ai",
+    "display_name": "Maarket \u2014 Discover the best software & AI tools for modern teams",
+    "submit_url": "https://maarket.ai/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 28.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "citablehub.com",
+    "display_name": "CitableHub \u2014 The Free AI-Readable Software Directory",
+    "submit_url": "https://citablehub.com/",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 27.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "theaiagentindex.com",
+    "display_name": "The AI Agent Index: Directory of 474 AI Agents (2026)",
+    "submit_url": "https://theaiagentindex.com/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 27.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "wishgram.xyz",
+    "display_name": "Journal16 \u2014 A Web Directory of 831 Working Sites",
+    "submit_url": "https://wishgram.xyz",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 27.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "waywuygan.xyz",
+    "display_name": "Thicket \u2014 A Curated Web Index",
+    "submit_url": "https://waywuygan.xyz/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 27.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agent-tools.cloud",
+    "display_name": "agent-tools.cloud",
+    "submit_url": "https://agent-tools.cloud/submit",
+    "supported_niches": [
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 26.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "botdir.dev",
+    "display_name": "Grok Bot Templates, Recipes & Plugins | BotDir",
+    "submit_url": "https://botdir.dev/submit/",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 26.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentic.ai",
+    "display_name": "Agentic.ai - Find AI That Actually Does Things",
+    "submit_url": "https://agentic.ai/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 26.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "buildshipper.com",
+    "display_name": "Launch your product. Get real clicks this week. \u00b7 BuildShipper",
+    "submit_url": "https://buildshipper.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 26.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "freeaidirectories.com",
+    "display_name": "Best Free AI Directories List (450+) | Submit Your AI Tool",
+    "submit_url": "https://freeaidirectories.com/submit-tool",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 26.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "addurl.online",
+    "display_name": "Add Your Website! | ADD URL",
+    "submit_url": "https://addurl.online/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 26.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "dynamite-ai.com",
+    "display_name": "dynamite-ai.com",
+    "submit_url": "https://www.dynamite-ai.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 26.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "arrisweb.com",
+    "display_name": "Social Bookmarking - ArrisWeb.com",
+    "submit_url": "https://www.arrisweb.com/web-directories/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 25.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "fundl.us",
+    "display_name": "Crowdfunding with Verified Metrics | Fundl",
+    "submit_url": "https://www.fundl.us/create-project",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 24.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitoolfinder.org",
+    "display_name": "AI Tool Finder",
+    "submit_url": "https://aitoolfinder.org/",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 24.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "showmeyoursaas.com",
+    "display_name": "Submit your product | ShowMeYourSaaS",
+    "submit_url": "https://showmeyoursaas.com/get-featured/",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 24.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "makerlist.io",
+    "display_name": "makerlist.io",
+    "submit_url": "https://makerlist.io/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 23.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "techloghub.com",
+    "display_name": "ProductPerch - A daily product launch platform for indie makers | TechLogHub",
+    "submit_url": "https://techloghub.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 23.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitoolex.com",
+    "display_name": "aitoolex.com",
+    "submit_url": "https://aitoolex.com/submit-ai-tool",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 23.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "seolisting.io",
+    "display_name": "SEO Listing: Free Business Directory with Dofollow Links",
+    "submit_url": "https://seolisting.io/add-listing",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 23.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "quicktoolz.com",
+    "display_name": "Free Online Tools and Software Directory | QuickToolz",
+    "submit_url": "https://quicktoolz.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 23.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "thehackstack.com",
+    "display_name": "thehackstack.com",
+    "submit_url": "https://thehackstack.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 23.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "authority.dejan.ai",
+    "display_name": "AI Brand Authority Index",
+    "submit_url": "https://authority.dejan.ai/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 22.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "junkstartups.com",
+    "display_name": "Submit Your Startup \u2014 LaunchPad \u2014 JunkStartups",
+    "submit_url": "https://junkstartups.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 22.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "romanlaunch.com",
+    "display_name": "Free Daily Product Launches for Makers - Roman Launch",
+    "submit_url": "https://romanlaunch.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 22.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "freestartupdirectories.com",
+    "display_name": "FreeStartupDirectories | Free Directory for Startups",
+    "submit_url": "https://freestartupdirectories.com/submit-tool",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 22.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "hereismysaas.com",
+    "display_name": "Discover Indie SaaS Tools, Free Directory",
+    "submit_url": "https://hereismysaas.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 22.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "toptool.io",
+    "display_name": "TopTool \u2014 Software and alternatives, reviewed by a person",
+    "submit_url": "https://toptool.io/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 22.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "freesaaslist.com",
+    "display_name": "SaaSList \u2014 SaaS and mobile app directory \u00b7 List for free",
+    "submit_url": "https://freesaaslist.com/en/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 22.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "bizwebdirectory.com",
+    "display_name": "Biz Web Directory | Business Directory & Company Listings",
+    "submit_url": "https://bizwebdirectory.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 21.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ibuildinpublic.com",
+    "display_name": "ibuildinpublic | Ship in public. Actually get found.",
+    "submit_url": "https://www.ibuildinpublic.com/signup",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 21.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ordalin.com",
+    "display_name": "Ordalin \u2014 find the right AI tool for the job",
+    "submit_url": "https://ordalin.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 21.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "402registry.com",
+    "display_name": "402registry \u2014 does an AI agent actually see your site?",
+    "submit_url": "https://402registry.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 20.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentsearchengine.app",
+    "display_name": "AI tools, agents & apps directory | Agent Search Engine",
+    "submit_url": "https://agentsearchengine.app/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 20.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "openmakers.io",
+    "display_name": "openmakers.io",
+    "submit_url": "https://openmakers.io/add-product",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 20.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "noizz.io",
+    "display_name": "Discover Brands & Products | Noizz",
+    "submit_url": "https://noizz.io/launch",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 19.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "everlist.dev",
+    "display_name": "EverList \u2014 Discoverability infrastructure for the AI era",
+    "submit_url": "https://everlist.dev/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 19.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "designeer.xyz",
+    "display_name": "Designeer: Inspiration, resources, tools & portfolios",
+    "submit_url": "https://designeer.xyz/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 19.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "alchemistai.cc",
+    "display_name": "Log In \u2014 AlchemistAI",
+    "submit_url": "https://alchemistai.cc/auth/login.php?redirect=https%3A%2F%2Falchemistai.cc%2Fseller%2Fadd-product.php",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 19.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "realtest.org",
+    "display_name": "Browser Benchmark Companion & Tool Comparison Platform \u2014 RealTest",
+    "submit_url": "https://realtest.org/submit/",
+    "supported_niches": [
+      "developer",
+      "video"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 19.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "smartbiztools.io",
+    "display_name": "Best AI Tools for Business Growth, Reviews & Comparisons",
+    "submit_url": "https://smartbiztools.io/submit-tool/",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 19.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchspot.ai",
+    "display_name": "LaunchSpot.ai \u2014 Launch your product to 140+ directories. | LaunchSpot",
+    "submit_url": "https://www.launchspot.ai/app/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 19.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "llmstxt.info",
+    "display_name": "Im llms.txt Verzeichnis eintragen \u00b7 llmstxt.info",
+    "submit_url": "https://llmstxt.info/submit/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 19.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ecomagenttools.com",
+    "display_name": "AI Tools for Ecommerce by Workflow | EcomAgentTools",
+    "submit_url": "https://ecomagenttools.com/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "youraitoolshop.com",
+    "display_name": "YourAIToolShop \u2014 Find the Right AI Tool Before Your Competitors Do",
+    "submit_url": "https://www.youraitoolshop.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitoolboard.com",
+    "display_name": "AIToolBoard",
+    "submit_url": "https://aitoolboard.com",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcp-marketplace.io",
+    "display_name": "MCP Marketplace | Discover & Install AI Tools",
+    "submit_url": "https://mcp-marketplace.io/submit",
+    "supported_niches": [
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "careerseeker.biz",
+    "display_name": "Career Seekers Directory - Listings of anything job and career related",
+    "submit_url": "https://careerseeker.biz/cgi-bin/pseek/addurl.cgi",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "oksaas.co",
+    "display_name": "OkSaaS",
+    "submit_url": "https://www.oksaas.co",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "creatortoolslist.com",
+    "display_name": "CreatorToolsList",
+    "submit_url": "https://creatortoolslist.com/list-your-tool",
+    "supported_niches": [
+      "developer"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 18.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchingnests.com",
+    "display_name": "LaunchingNests - Launch Your Products",
+    "submit_url": "https://www.launchingnests.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "prolistings.co.za",
+    "display_name": "Business Directory South Africa | Find & List Local Businesses",
+    "submit_url": "https://www.prolistings.co.za/add-listing/",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 18.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "prkatalog.info",
+    "display_name": "PRKatalog - free curated web directory with quality scores",
+    "submit_url": "https://prkatalog.info/submit-site",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 17.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ignitae.com",
+    "display_name": "Ignitae: Launch your indie project",
+    "submit_url": "https://ignitae.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 17.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "whatareyoubuilding.ai",
+    "display_name": "WhatAreYouBuilding.AI: indie builder & AI product directory",
+    "submit_url": "https://whatareyoubuilding.ai/product/BDXO4RddZeoQ3e5EUcAl",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 17.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "sellular.online",
+    "display_name": "35 Best Directories to Submit Your App in 2026 (With Domain Authority Scores) |",
+    "submit_url": "https://sellular.online/guides/best-directories-to-submit-your-app-2026",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 17.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "intelligenttools.co",
+    "display_name": "Intelligent Tools",
+    "submit_url": "https://intelligenttools.co",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 17.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiautomators.io",
+    "display_name": "AI Automators \u2014 Find AI Automation Agencies, Consultants & Freelancers",
+    "submit_url": "https://aiautomators.io/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 16.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ideavalu.com",
+    "display_name": "ideavalu.com",
+    "submit_url": "https://www.ideavalu.com/launch",
+    "supported_niches": [
+      "ai",
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 16.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indiehackernews.com",
+    "display_name": "Indie Hacker News",
+    "submit_url": "https://indiehackernews.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 16.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "saasquirrel.com",
+    "display_name": "Discover Indie Apps, SaaS & Developer Tools | SaaSquirrel",
+    "submit_url": "https://www.saasquirrel.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 16.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aikendra.com",
+    "display_name": "AI Kendra \u2014 Discover AI Tools & Open Source",
+    "submit_url": "https://aikendra.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 16.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "origintech.live",
+    "display_name": "Amni-CAD: Parametric 3D CAD in the browser that tests its own parts, with an AI",
+    "submit_url": "https://origintech.live/submit",
+    "supported_niches": [
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 16.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "promptmanage.com",
+    "display_name": "promptmanage.com",
+    "submit_url": "https://promptmanage.com/en/directory",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 16.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "everfeatured.com",
+    "display_name": "EverFeatured | Discover Products Worth Featuring",
+    "submit_url": "https://www.everfeatured.com/dashboard",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 16.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ai-saas.org",
+    "display_name": "ai-saas.org",
+    "submit_url": "https://ai-saas.org/",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 15.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "hyzenpro.com",
+    "display_name": "HyzenPro",
+    "submit_url": "https://hyzenpro.com",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 15.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchdir.com",
+    "display_name": "LaunchDir - Discover & Launch Amazing Products Every Week",
+    "submit_url": "https://launchdir.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 15.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchglobally.com",
+    "display_name": "LaunchGlobally - Free Platform for Startup Promotion",
+    "submit_url": "https://launchglobally.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 15.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "topratedbizlist.com",
+    "display_name": "TopRatedBizList - Find Top-Rated Businesses & Services",
+    "submit_url": "https://topratedbizlist.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 15.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "madelaunch.com",
+    "display_name": "Login | MadeLaunch",
+    "submit_url": "https://madelaunch.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 15.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "makeroo.app",
+    "display_name": "Submit your product from your AI agent (MCP server) \u2014 Makeroo",
+    "submit_url": "https://makeroo.app/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 15.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "joinly.xyz",
+    "display_name": "Joinly",
+    "submit_url": "https://www.joinly.xyz",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 14.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "gigatools.app",
+    "display_name": "GigaTools.app | Discover & Launch Software Tools, Web, iOS, Android & ma",
+    "submit_url": "https://gigatools.app/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 14.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "krawlup.com",
+    "display_name": "krawlup \u00b7 AI Visibility: What Do the AIs Say About Your Site?",
+    "submit_url": "https://krawlup.com/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 14.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "innovaai.io",
+    "display_name": "AI & White-Label Service Catalog for Agencies | InnovaAI",
+    "submit_url": "https://innovaai.io/submit-tool",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 14.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "legalaimcp.com",
+    "display_name": "Legal MCP Servers & AI Tools for Law Firms | LegalAIMCP",
+    "submit_url": "https://legalaimcp.com/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 14.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "curated.software",
+    "display_name": "Curated - Software that doesn't trap you",
+    "submit_url": "https://curated.software/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 14.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indie-forge.net",
+    "display_name": "IndieForge",
+    "submit_url": "https://indie-forge.net/login",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 14.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "greenrocket.app",
+    "display_name": "GreenRocket | The launchpad for the next generation of tech products",
+    "submit_url": "https://greenrocket.app/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 14.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "weeklylaunches.com",
+    "display_name": "Weekly Launches \u2014 Discover what founders are launching this week",
+    "submit_url": "https://weeklylaunches.com/new/product",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 14.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiagentcensus.com",
+    "display_name": "AI Agent Census",
+    "submit_url": "https://aiagentcensus.com",
+    "supported_niches": [
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 13.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "oneaiguide.com",
+    "display_name": "Best AI Tools: Compare 1,000+ Software Tools, One AI Guide",
+    "submit_url": "https://oneaiguide.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 13.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "appbuildersph.com",
+    "display_name": "Abakada.org \u2014 Free digital tools for learning anywhere \u00b7 App Builders PH",
+    "submit_url": "https://appbuildersph.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 13.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibecodedit.com",
+    "display_name": "Vibe Coded It \u2014 Launch your vibe coded startup in under a minute",
+    "submit_url": "https://vibecodedit.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 13.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "marketraa.com",
+    "display_name": "Marketraa: Marketing Tool Directory for the AI Era",
+    "submit_url": "https://www.marketraa.com/",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 13.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "candevsdosomething.com",
+    "display_name": "CanDevsDoSomething Ships",
+    "submit_url": "https://candevsdosomething.com/ships/new",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 12.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "shipcred.app",
+    "display_name": "ShipCred",
+    "submit_url": "https://shipcred.app/",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 12.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiportalx.com",
+    "display_name": "AIPortalX | 3000+ AI Models & 1000+ AI Tools - Discover, Compare, Test",
+    "submit_url": "https://aiportalx.com/tools/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 12.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indihunt.in",
+    "display_name": "IndiHunt \u2014 Discover & Launch the Best New Products",
+    "submit_url": "https://indihunt.in/new",
+    "supported_niches": [
+      "ai",
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 12.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpi.app",
+    "display_name": "mcpi.app",
+    "submit_url": "https://mcpi.app",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 12.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitools-directory.com",
+    "display_name": "AITools-Directory.com",
+    "submit_url": "https://www.aitools-directory.com",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 12.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchtrust.co",
+    "display_name": "What indie developers launched today. | LaunchTrust",
+    "submit_url": "https://launchtrust.co/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 11.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "nutsgrowth.com",
+    "display_name": "Startup directory & honest SaaS reviews \u2013 NutsGrowth",
+    "submit_url": "https://nutsgrowth.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 11.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "saas-scout-hub.base44.app",
+    "display_name": "SaaS Scout",
+    "submit_url": "https://saas-scout-hub.base44.app/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 11.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "submitandrank.com",
+    "display_name": "Submit Your Website for Free | SubmitAndRank Directory",
+    "submit_url": "https://submitandrank.com/submit-tool",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 11.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agman.app",
+    "display_name": "AGMAN | Discovery & Distribution Network",
+    "submit_url": "https://www.agman.app/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 11.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentvet.ai",
+    "display_name": "Submit Your AI Agent: Free Listing | AgentVet.ai",
+    "submit_url": "https://agentvet.ai/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 11.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "heresmyai.com",
+    "display_name": "Here's My AI: AI tools worth your time - Here's My AI",
+    "submit_url": "https://heresmyai.com/tools/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 11.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "sidedock.io",
+    "display_name": "Sidedock \u2014 AI\u00b7\uc0ac\uc774\ub4dc \ud504\ub85c\uc81d\ud2b8 \ubc1c\uacac \ud50c\ub7ab\ud3fc",
+    "submit_url": "https://sidedock.io/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 11.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aishowcase.online",
+    "display_name": "AI Project Showcase - \u05d2\u05dc\u05e8\u05d9\u05d9\u05ea \u05e4\u05e8\u05d5\u05d9\u05e7\u05d8\u05d9\u05dd \u05e9\u05e0\u05d1\u05e0\u05d5 \u05e2\u05dd \u05d1\u05d9\u05e0\u05d4 \u05de\u05dc\u05d0\u05db\u05d5\u05ea\u05d9\u05ea",
+    "submit_url": "https://aishowcase.online/add",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 10.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentaccess.dk",
+    "display_name": "AgentAccess \u2014 Danish APIs and data for AI agents",
+    "submit_url": "https://agentaccess.dk/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 10.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "plugmcp.ai",
+    "display_name": "Submit an MCP server | PlugMCP",
+    "submit_url": "https://plugmcp.ai/mcp/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 10.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ailistingo.com",
+    "display_name": "AI Directory Submission Service | Boost SEO Fast",
+    "submit_url": "http://ailistingo.com/add-listing",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 10.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "allofalpha.com",
+    "display_name": "Research and Educational PDFs in the Alpha Library - AllOfAlpha.com",
+    "submit_url": "https://allofalpha.com/register",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 10.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitoolscover.com",
+    "display_name": "AI Tools Cover - Discover the Best AI Tools",
+    "submit_url": "https://aitoolscover.com/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 10.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launch-daddy.com",
+    "display_name": "LaunchDaddy - Discover New Products",
+    "submit_url": "https://launch-daddy.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 10.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "withaitools.com",
+    "display_name": "With AI Tools - Discover the Best AI Tools for Every Task",
+    "submit_url": "https://www.withaitools.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 9.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiworkflows.tools",
+    "display_name": "AI Workflows \u2013 Step-by-Step Guides for Every Creative Goal | AI Workflows",
+    "submit_url": "https://aiworkflows.tools/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 9.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agenthivex.com",
+    "display_name": "agenthivex.com",
+    "submit_url": "https://agenthivex.com/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 9.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "buildstacktools.com",
+    "display_name": "Build Stack Tools \u2014 AI tools for builders",
+    "submit_url": "https://buildstacktools.com/submit.html",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 9.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "get-seen.live",
+    "display_name": "get-seen.live \u2014 The free launch board ranked by clicks.",
+    "submit_url": "https://get-seen.live/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 9.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpserverspot.com",
+    "display_name": "MCP Server Spot - The #1 MCP Servers Directory & Learning Hub",
+    "submit_url": "https://www.mcpserverspot.com/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 9.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "lookma.dev",
+    "display_name": "Look Ma | Vibe-Coded Projects Showcase",
+    "submit_url": "https://lookma.dev/",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 9.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiknow.cc",
+    "display_name": "aiknow - AI tool search: describe the task, find the right AI tool",
+    "submit_url": "https://www.aiknow.cc/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mindscout.net",
+    "display_name": "MindScout: Discover Self-Care & Productivity Apps",
+    "submit_url": "https://mindscout.net/submit-project",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "harness-hub.org",
+    "display_name": "Harness Hub \u2014 the agentic harness engineering directory",
+    "submit_url": "https://harness-hub.org/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "upfynd.com",
+    "display_name": "Upfynd - The best new software, ranked by the people who use it",
+    "submit_url": "https://upfynd.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 8.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "freesaasdirectories.com",
+    "display_name": "SaaS & AI Software Directory | FreeSaaSDirectories",
+    "submit_url": "https://freesaasdirectories.com/submit-tool",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "founderstackafrica.com",
+    "display_name": "FounderStack Africa: Startup Tools, Guides & Companies",
+    "submit_url": "https://founderstackafrica.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.2,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aidude.com",
+    "display_name": "AIDude - Discover the Best AI Tools",
+    "submit_url": "https://aidude.com/submit-tool",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 8.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "pojoapps.com",
+    "display_name": "PojoApps Directory",
+    "submit_url": "https://pojoapps.com/login?return_to=/submit_app",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "prouct.com",
+    "display_name": "Prouct | Discover physical & digital products",
+    "submit_url": "https://www.prouct.com/en",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 8.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentskillsdir.com",
+    "display_name": "Agent Skills Directory: Claude Skills & MCP | AgentSkillsDir",
+    "submit_url": "https://agentskillsdir.com/submit",
+    "supported_niches": [
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchup.club",
+    "display_name": "LaunchUp Club",
+    "submit_url": "https://www.launchup.club/login",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 7.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "promptreach.ai",
+    "display_name": "Free Business Listing | Get Found by AI | Prompt Reach",
+    "submit_url": "https://promptreach.ai/list-your-business-for-ai-discovery/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "hlist.cc",
+    "display_name": "HList \u2014 The Honest List of AI Tools",
+    "submit_url": "https://hlist.cc/submit/",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "productnest.online",
+    "display_name": "ProductNest \u2014 Launch Your Product to the World",
+    "submit_url": "https://productnest.online/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "thistool.com",
+    "display_name": "ThisTool \u2013 Discover the Best AI & Web Tools",
+    "submit_url": "https://thistool.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ctrlaltship.com",
+    "display_name": "CtrlAltShip - Micro SaaS Directory",
+    "submit_url": "https://ctrlaltship.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "appboard.xyz",
+    "display_name": "Appboard \u2014 Leaderboard for Developer Tools & AI Products",
+    "submit_url": "https://appboard.xyz/apps/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 7.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpdir.dev",
+    "display_name": "MCP Hub \u2014 The Largest Open MCP Server Directory",
+    "submit_url": "https://mcpdir.dev/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 6.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcppedia.com",
+    "display_name": "MCP Server Directory for Claude, Cursor & VS Code | MCPpedia",
+    "submit_url": "https://mcppedia.com/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 6.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibed.world",
+    "display_name": "vibed | vibe-coded project directory",
+    "submit_url": "https://www.vibed.world/projects/new",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 6.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "etooly.eu",
+    "display_name": "The Global AI Tools & Software Directory | etooly.eu",
+    "submit_url": "https://etooly.eu/",
+    "supported_niches": [
+      "ai",
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 6.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "uppeek.app",
+    "display_name": "UpPeek | Discover New Apps, AI Tools & Indie Products",
+    "submit_url": "https://uppeek.app/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 6.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "astrodiscover.ai.studio",
+    "display_name": "Astro Discover \u2013 Best AI Tools, Software & Startups Directory",
+    "submit_url": "https://astrodiscover.ai.studio/submit",
+    "supported_niches": [
+      "ai",
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "digitaldany.com",
+    "display_name": "Discover the Best SaaS Tools and Software | DigitalDany",
+    "submit_url": "https://digitaldany.com/saas/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiagents.org",
+    "display_name": "Submit \u00b7 aiagents.org",
+    "submit_url": "https://aiagents.org/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "edtechscout.com",
+    "display_name": "EdTech Scout - Find the Right EdTech Tools",
+    "submit_url": "https://www.edtechscout.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibecode.fun",
+    "display_name": "Vibe Coding Apps & Tools | vibecode.fun",
+    "submit_url": "https://vibecode.fun/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "getvibeshelf.com",
+    "display_name": "VibeShelf | Global Vibe Coding Web App Showcase & AI Tools Directory",
+    "submit_url": "https://getvibeshelf.com",
+    "supported_niches": [
+      "ai",
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indieraiders.com",
+    "display_name": "\uad6d\ub0b4 \uc778\ub514 \uc11c\ube44\uc2a4\u00b7AI \ub3c4\uad6c\u00b7\uac1c\ubc1c \ub3c4\uad6c \ubc1c\uacac | Indie Raiders",
+    "submit_url": "https://indieraiders.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 5.3,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "foundersengineroom.com",
+    "display_name": "List your company free | Founders Engine Room",
+    "submit_url": "https://foundersengineroom.com/join",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 4.9,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "cphaihub.com",
+    "display_name": "Copenhagen AI Hub \u2014 AI Events, Jobs, Startups & News | CPH AI Hub",
+    "submit_url": "https://cphaihub.com/projects/new",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 4.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "clawsites.com",
+    "display_name": "Discover AI Agents & AI Tools | ClawSites",
+    "submit_url": "https://www.clawsites.com/",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 3.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "featuredaitools.ai",
+    "display_name": "AI Tools & Websites Directory | FeaturedAITools",
+    "submit_url": "https://www.featuredaitools.ai/submit-ai-tool/",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 3.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "productlaunches.in",
+    "display_name": "Product Launches - Discover & Vote on Today's Best Products | Daily Pro",
+    "submit_url": "https://www.productlaunches.in/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 3.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agenthermes.ai",
+    "display_name": "Agent Card Registry | AgentHermes",
+    "submit_url": "https://agenthermes.ai/registry",
+    "supported_niches": [
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 3.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "de.develif.com",
+    "display_name": "DevElif | Kostenlose Dofollow-Backlinks & Sofortige",
+    "submit_url": "https://de.develif.com/add",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 2.8,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "geniusforges.com",
+    "display_name": "GeniusForges",
+    "submit_url": "https://geniusforges.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 2.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "saaslist.io",
+    "display_name": "saaslist.io",
+    "submit_url": "https://www.saaslist.io/products/new",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 2.6,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchradar.se",
+    "display_name": "LaunchRadar \u2014 Find the right European software for your business.",
+    "submit_url": "https://launchradar.se/en/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 2.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "usemyai.pro",
+    "display_name": "usemyai.pro",
+    "submit_url": "https://www.usemyai.pro/launch-kit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 2.4,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibblelaunch.com",
+    "display_name": "Discover AI-Built & Indie Apps | VibbleLaunch",
+    "submit_url": "https://www.vibblelaunch.com/login",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 1.7,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "makerrelay.com",
+    "display_name": "MakerRelay \u2013 Discover AI tools, Claude skills & dev apps",
+    "submit_url": "https://makerrelay.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 1.5,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "justbidder.com",
+    "display_name": "Justbidder | Free Product Listing & Bid-to-Rank Director",
+    "submit_url": "https://www.justbidder.com/submit?type=website",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.1,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentfolio.online",
+    "display_name": "AgentFolio \u2014 Get Your AI Agent Discovered",
+    "submit_url": "https://agentfolio.online/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "agentready.to",
+    "display_name": "Submit Your Website to the AI-Ready Directory | AgentReady",
+    "submit_url": "https://agentready.to/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ai-vision.top",
+    "display_name": "Submit Product - Get Cited by Perplexity, SearchGPT & Claude | AI-Vision",
+    "submit_url": "https://ai-vision.top/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ai.swegrowth.id",
+    "display_name": "ai.swegrowth.id: community AI skills",
+    "submit_url": "https://ai.swegrowth.id/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiiin.in",
+    "display_name": "AI in India - Discover India's Artificial Intelligence Revolution - AIIIN.in",
+    "submit_url": "https://aiiin.in/submit",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiproductshunt.com",
+    "display_name": "AI Products: Discover the Future of Innovation",
+    "submit_url": "https://aiproductshunt.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aiprojectboard.com",
+    "display_name": "AI Project Board",
+    "submit_url": "https://aiprojectboard.com/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "aitoolbee.com",
+    "display_name": "AI Tool Bee",
+    "submit_url": "https://aitoolbee.com/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "ar.develif.com",
+    "display_name": "DevElif | \u0631\u0648\u0627\u0628\u0637 \u062e\u0644\u0641\u064a\u0629 \u062f\u0648\u0641\u0644\u0648 \u0645\u062c\u0627\u0646\u064a\u0629 \u0648\u0646\u0634\u0631 \u0641\u0648\u0631\u064a",
+    "submit_url": "https://ar.develif.com/add",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "arkaiv.id",
+    "display_name": "Kirim SaaS \u2014 Arkaiv.id",
+    "submit_url": "https://www.arkaiv.id/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "devappshowcase.com",
+    "display_name": "DevApp Showcase",
+    "submit_url": "https://www.devappshowcase.com/dashboard/list-app",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "discovr.club",
+    "display_name": "Discovr - Discover early-stage products",
+    "submit_url": "https://discovr.club/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "es.develif.com",
+    "display_name": "DevElif | Backlinks Dofollow Gratis y Publicaci\u00f3n Inmed",
+    "submit_url": "https://es.develif.com/add",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "firstusers.co",
+    "display_name": "FirstUsers \u2014 Get your first users before you launch",
+    "submit_url": "https://firstusers.co/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "fr.develif.com",
+    "display_name": "DevElif | Backlinks Dofollow Gratuits et Publication Im",
+    "submit_url": "https://fr.develif.com/add",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indialt.in",
+    "display_name": "IndiAlt - Explore Indian Alternatives to Global Products",
+    "submit_url": "https://indialt.in/submit",
+    "supported_niches": [
+      "saas",
+      "software"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "indiehub.space",
+    "display_name": "indiehub.space",
+    "submit_url": "https://www.indiehub.space/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "karostartup.in",
+    "display_name": "KaroStartup",
+    "submit_url": "https://www.karostartup.in",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "kolbot.app",
+    "display_name": "Kolbot",
+    "submit_url": "https://kolbot.app/SubmitAgent",
+    "supported_niches": [
+      "agents",
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchground.co.ke",
+    "display_name": "LaunchGround | Kenya's homegrown launchpad for builders",
+    "submit_url": "https://launchground.co.ke/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "launchloop.in",
+    "display_name": "Launchloop \u2014 Product Discovery, Beta Testing & Startup Feedback Loops",
+    "submit_url": "https://launchloop.in/products/new",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "loadmy.tools",
+    "display_name": "LoadMy.tools",
+    "submit_url": "https://loadmy.tools/submit-tool",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "makershake.com",
+    "display_name": "MakerShake \u2014 Home for indie makers, vibe coders, weekend shippers",
+    "submit_url": "https://makershake.com/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpagentsmarket.com",
+    "display_name": "MCP Agents Market \u2014 MCP Servers, Skills, Plugins & Agents",
+    "submit_url": "https://mcpagentsmarket.com/submit",
+    "supported_niches": [
+      "agents",
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpdirectory.org",
+    "display_name": "MCP Directory \u2014 official MCP servers for Cursor and Claude",
+    "submit_url": "https://mcpdirectory.org/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpfair.com",
+    "display_name": "mcpfair.com",
+    "submit_url": "https://mcpfair.com",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpreel.com",
+    "display_name": "mcpreel.com",
+    "submit_url": "https://mcpreel.com",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "mcpserver.ever.works",
+    "display_name": "Discover | Awesome MCP Servers",
+    "submit_url": "https://mcpserver.ever.works/submit",
+    "supported_niches": [
+      "ai",
+      "mcp"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "neatlittleapps.com",
+    "display_name": "List your app \u00b7 NeatLittleApps",
+    "submit_url": "https://neatlittleapps.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "nextaiscout.co",
+    "display_name": "Next AI Scout \u2014 AI Tools Directory, Reviews & Prompt Resources",
+    "submit_url": "https://nextaiscout.co/submit-tool",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "orbitlist.io",
+    "display_name": "Submit your product \u2014 orbitlist.io",
+    "submit_url": "https://orbitlist.io/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "productcircle.tech",
+    "display_name": "Launch Your Product | ProductCircle",
+    "submit_url": "https://productcircle.tech/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "proflix.fr",
+    "display_name": "Proflix: SaaS tools for small teams, checked by hand",
+    "submit_url": "https://proflix.fr/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "smozin.com",
+    "display_name": "Useful Websites, Web Directory and AI Tools | SMOZIN",
+    "submit_url": "https://smozin.com/en/submit-website/",
+    "supported_niches": [
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "tasktools.tech",
+    "display_name": "Submit your AI tool \u2014 TaskTools",
+    "submit_url": "https://tasktools.tech/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "toolkit-ai.net",
+    "display_name": "Submit a tool \u00b7 AI Directory",
+    "submit_url": "https://toolkit-ai.net/submit",
+    "supported_niches": [
+      "ai"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "toolverse.baby",
+    "display_name": "ToolVerse \u2014 130+ Free Privacy-First Online Tools (No Upload)",
+    "submit_url": "https://toolverse.baby/submit",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "useek.net",
+    "display_name": "USeek - Launch & Showcase Products for Indie Developers",
+    "submit_url": "https://useek.net",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibedmarket.com",
+    "display_name": "Watch and discover \u2014 Vibed Market",
+    "submit_url": "https://vibedmarket.com/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibehunt.io",
+    "display_name": "VibeHunt \u2014 Launchpad for Vibe Coders",
+    "submit_url": "https://vibehunt.io/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": true,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibelaunch.site",
+    "display_name": "Vibelaunch - Launch Platform for Innovative Products",
+    "submit_url": "https://vibelaunch.site/",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "vibespark.co",
+    "display_name": "VibeSpark \u2014 Verified AI Startup Directory",
+    "submit_url": "https://vibespark.co/auth/signin?redirectTo=/submit",
+    "supported_niches": [
+      "developer",
+      "general",
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": false,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  },
+  {
+    "domain": "whatwemade.app",
+    "display_name": "WhatWeMade: open-source and AI-assisted tools and apps",
+    "submit_url": "https://whatwemade.app/new",
+    "supported_niches": [
+      "saas",
+      "software",
+      "startup"
+    ],
+    "known_dofollow": true,
+    "requires_account": true,
+    "requires_email_activation": false,
+    "authority_score": 0.0,
+    "authority_source": "dataforseo",
+    "traffic_rank": null,
+    "metrics_enriched_date": "2026-12-17"
+  }
+]

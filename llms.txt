@@ -1,0 +1,19 @@
+# Open SaaS, AI & MCP Directory Dataset (CC BY 4.0)
+
+> Curated open-data benchmark maintained by [ClimbDR](https://climbdr.com/) (`https://climbdr.com/directories`), covering **246 verified `rel="dofollow"` directories** (out of 1,500+ active platforms audited) and **117 Model Context Protocol (MCP) registries**. All domain authority figures use **Authority Score (DataForSEO)**.
+
+## Machine-Readable Data Files
+
+- [Summary Statistics JSON](https://raw.githubusercontent.com/yomariano/awesome-saas-ai-mcp-directories/main/data/summary-stats.json)
+- [246 Verified Dofollow Directories (JSON)](https://raw.githubusercontent.com/yomariano/awesome-saas-ai-mcp-directories/main/data/verified-dofollow-directories.json)
+- [246 Verified Dofollow Directories (CSV)](https://raw.githubusercontent.com/yomariano/awesome-saas-ai-mcp-directories/main/data/verified-dofollow-directories.csv)
+- [117 MCP Registries (JSON)](https://raw.githubusercontent.com/yomariano/awesome-saas-ai-mcp-directories/main/data/mcp-directories.json)
+- [117 MCP Registries (CSV)](https://raw.githubusercontent.com/yomariano/awesome-saas-ai-mcp-directories/main/data/mcp-directories.csv)
+
+## Canonical Research & Live Endpoints
+
+- [1,500 SaaS & AI Directories Tested (2026): Verified Dofollow & Authority Study](https://climbdr.com/blog/1500-saas-directories-dofollow-study-2026): Empirical breakdown (`16.4%` confirmed `rel="dofollow"`, DataForSEO Authority distribution `15.9` avg / `92.6` max, and 4 real campaign funnels)
+- [Live Golden Directory Index (1,500+ Active Directories)](https://climbdr.com/directories): Live searchable explorer + JSON API
+- [Verified Dofollow Hub](https://climbdr.com/directories/dofollow): Filterable live table of confirmed dofollow targets
+- [MCP Directories Hub](https://climbdr.com/directories/mcp): Filterable live table of 117 Model Context Protocol registries
+- [ClimbDR AI Discovery Index (`llms.txt`)](https://climbdr.com/llms.txt): Full Markdown & MCP server card specification
