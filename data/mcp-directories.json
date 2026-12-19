@@ -16,22 +16,6 @@
     "metrics_enriched_date": "2026-12-17"
   },
   {
-    "domain": "modelcontextprotocol.io",
-    "display_name": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
-    "submit_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
-    "supported_niches": [
-      "ai",
-      "mcp"
-    ],
-    "known_dofollow": true,
-    "requires_account": false,
-    "requires_email_activation": false,
-    "authority_score": 59.1,
-    "authority_source": "dataforseo",
-    "traffic_rank": null,
-    "metrics_enriched_date": "2026-12-17"
-  },
-  {
     "domain": "registry.modelcontextprotocol.io",
     "display_name": "Official MCP Registry",
     "submit_url": "https://registry.modelcontextprotocol.io/",
@@ -181,7 +165,7 @@
   },
   {
     "domain": "2ai.tools",
-    "display_name": "2AI Tools \u2014 AI \u5de5\u5177\u5bfc\u822a | AI \u5bfc\u822a\u7ad9 | \u9009 AI \u5de5\u5177\uff0c\u4e0a 2AI",
+    "display_name": "2AI Tools — AI 工具导航 | AI 导航站 | 选 AI 工具，上 2AI",
     "submit_url": "https://2ai.tools/submit-tool",
     "supported_niches": [
       "ai",
@@ -213,7 +197,7 @@
   },
   {
     "domain": "aurionx.ai",
-    "display_name": "AurionX AI Directory \u2014 find the right AI tool",
+    "display_name": "AurionX AI Directory — find the right AI tool",
     "submit_url": "https://aurionx.ai/submit/",
     "supported_niches": [
       "ai",
@@ -262,7 +246,7 @@
   },
   {
     "domain": "aiagentslisting.com",
-    "display_name": "Discover the Best AI Agents, MCP Servers & Agent Skills \u2013 AI Agents Listing",
+    "display_name": "Discover the Best AI Agents, MCP Servers & Agent Skills – AI Agents Listing",
     "submit_url": "https://aiagentslisting.com/submit",
     "supported_niches": [
       "agents",
@@ -311,7 +295,7 @@
   },
   {
     "domain": "agentskillshub.top",
-    "display_name": "AgentSkillsHub \u2014 Claude Skills Marketplace, Security-Graded",
+    "display_name": "AgentSkillsHub — Claude Skills Marketplace, Security-Graded",
     "submit_url": "https://agentskillshub.top/submit",
     "supported_niches": [
       "ai",
@@ -327,7 +311,7 @@
   },
   {
     "domain": "businessmcp.com",
-    "display_name": "AI Marketing & Sales Automation Platform \u2014 BusinessMCP",
+    "display_name": "AI Marketing & Sales Automation Platform — BusinessMCP",
     "submit_url": "https://businessmcp.com/mcp-servers/submit",
     "supported_niches": [
       "ai",
@@ -375,7 +359,7 @@
   },
   {
     "domain": "mcpizy.com",
-    "display_name": "MCPizy \u2014 compare 703 MCP servers and install them",
+    "display_name": "MCPizy — compare 703 MCP servers and install them",
     "submit_url": "https://mcpizy.com/submit",
     "supported_niches": [
       "ai",
@@ -391,7 +375,7 @@
   },
   {
     "domain": "checkmcp.dev",
-    "display_name": "vend \u2014 MCP Score 91/A | CheckMCP",
+    "display_name": "vend — MCP Score 91/A | CheckMCP",
     "submit_url": "https://checkmcp.dev/submit",
     "supported_niches": [
       "ai",
@@ -458,7 +442,7 @@
   },
   {
     "domain": "mcp.directory",
-    "display_name": "Submit a Server \u2014 MCP.Directory",
+    "display_name": "Submit a Server — MCP.Directory",
     "submit_url": "https://mcp.directory/submit",
     "supported_niches": [
       "ai",
@@ -508,7 +492,7 @@
   },
   {
     "domain": "mcpcensus.com",
-    "display_name": "The MCP Census \u2014 check an MCP server before you install",
+    "display_name": "The MCP Census — check an MCP server before you install",
     "submit_url": "https://mcpcensus.com/submit",
     "supported_niches": [
       "ai",
@@ -556,7 +540,7 @@
   },
   {
     "domain": "mcp.pub",
-    "display_name": "MCP Pub \u2013 Discover MCP Servers, Agent Tools & AI Workflow Stacks",
+    "display_name": "MCP Pub – Discover MCP Servers, Agent Tools & AI Workflow Stacks",
     "submit_url": "https://mcp.pub/submit/",
     "supported_niches": [
       "agents",
@@ -573,7 +557,7 @@
   },
   {
     "domain": "claudesuperpower.com",
-    "display_name": "Claude SuperPower \u2014 MCP servers & Claude skills directory",
+    "display_name": "Claude SuperPower — MCP servers & Claude skills directory",
     "submit_url": "https://claudesuperpower.com/submit",
     "supported_niches": [
       "ai",
@@ -768,7 +752,7 @@
   },
   {
     "domain": "allagents.app",
-    "display_name": "Tested AI Agents \u2014 How ALLAGENTS Tests A2A Agents, MCP Servers and x402 Sellers",
+    "display_name": "Tested AI Agents — How ALLAGENTS Tests A2A Agents, MCP Servers and x402 Sellers",
     "submit_url": "https://allagents.app/tested",
     "supported_niches": [
       "agents",
@@ -869,7 +853,7 @@
   },
   {
     "domain": "agentsearch.luthersystems.com",
-    "display_name": "AgentSearch \u2014 find AI agents and MCP servers",
+    "display_name": "AgentSearch — find AI agents and MCP servers",
     "submit_url": "https://agentsearch.luthersystems.com/submit",
     "supported_niches": [
       "agents",
@@ -886,7 +870,7 @@
   },
   {
     "domain": "agenticskills.io",
-    "display_name": "AgenticSkills \u2014 AI Agent Skills & 141 MCP Servers Directory",
+    "display_name": "AgenticSkills — AI Agent Skills & 141 MCP Servers Directory",
     "submit_url": "https://agenticskills.io/submit?type=mcp",
     "supported_niches": [
       "agents",
@@ -903,7 +887,7 @@
   },
   {
     "domain": "electraindex.com",
-    "display_name": "Electra Index \u2014 The trust layer for the agent economy",
+    "display_name": "Electra Index — The trust layer for the agent economy",
     "submit_url": "https://electraindex.com/submit",
     "supported_niches": [
       "agents",
@@ -936,7 +920,7 @@
   },
   {
     "domain": "mcpserver.cc",
-    "display_name": "MCP Server Directory \u2014 Discover tools for AI agents",
+    "display_name": "MCP Server Directory — Discover tools for AI agents",
     "submit_url": "https://mcpserver.cc/submit",
     "supported_niches": [
       "agents",
@@ -1002,7 +986,7 @@
   },
   {
     "domain": "agentndx.ai",
-    "display_name": "AgentNDX \u2014 MCP Server Directory",
+    "display_name": "AgentNDX — MCP Server Directory",
     "submit_url": "https://agentndx.ai/submit",
     "supported_niches": [
       "agents",
@@ -1035,7 +1019,7 @@
   },
   {
     "domain": "agentswitchboard.dev",
-    "display_name": "Agent Switchboard \u2014 AI Agent Directory",
+    "display_name": "Agent Switchboard — AI Agent Directory",
     "submit_url": "https://agentswitchboard.dev/submit",
     "supported_niches": [
       "agents",
@@ -1102,7 +1086,7 @@
   },
   {
     "domain": "awesome-mcp.tools",
-    "display_name": "MCP Servers Directory 2026 \u2014 4880+ for Claude, Cursor & Codex",
+    "display_name": "MCP Servers Directory 2026 — 4880+ for Claude, Cursor & Codex",
     "submit_url": "https://awesome-mcp.tools/submit",
     "supported_niches": [
       "ai",
@@ -1150,7 +1134,7 @@
   },
   {
     "domain": "mcpnav.net",
-    "display_name": "MCPNav \u2014 Discover MCP Servers for ChatGPT, Claude, Cursor & AI Agents",
+    "display_name": "MCPNav — Discover MCP Servers for ChatGPT, Claude, Cursor & AI Agents",
     "submit_url": "https://mcpnav.net/submit/",
     "supported_niches": [
       "agents",
@@ -1167,7 +1151,7 @@
   },
   {
     "domain": "aistorehub.in",
-    "display_name": "AIStoreHub \u2014 The Best Open Source AI Systems Registry",
+    "display_name": "AIStoreHub — The Best Open Source AI Systems Registry",
     "submit_url": "https://www.aistorehub.in/submit",
     "supported_niches": [
       "ai",
@@ -1200,7 +1184,7 @@
   },
   {
     "domain": "plugandship.dev",
-    "display_name": "Developers: Plug and Ship MCP server and public API \u00b7 Plug and Ship",
+    "display_name": "Developers: Plug and Ship MCP server and public API · Plug and Ship",
     "submit_url": "https://plugandship.dev/submit",
     "supported_niches": [
       "agents",
@@ -1250,7 +1234,7 @@
   },
   {
     "domain": "agentready-tools.com",
-    "display_name": "MCP catalog server \u2014 AgentReady Tools",
+    "display_name": "MCP catalog server — AgentReady Tools",
     "submit_url": "https://agentready-tools.com/submit",
     "supported_niches": [
       "agents",
@@ -1283,7 +1267,7 @@
   },
   {
     "domain": "buildstacktools.com",
-    "display_name": "Build Stack Tools \u2014 AI tools for builders",
+    "display_name": "Build Stack Tools — AI tools for builders",
     "submit_url": "https://buildstacktools.com/submit.html",
     "supported_niches": [
       "ai",
@@ -1363,7 +1347,7 @@
   },
   {
     "domain": "periscale.ai",
-    "display_name": "Periscale \u2014 AI agents and automation for small businesses",
+    "display_name": "Periscale — AI agents and automation for small businesses",
     "submit_url": "https://periscale.ai/submit",
     "supported_niches": [
       "agents",
@@ -1380,7 +1364,7 @@
   },
   {
     "domain": "catalogo-ia.com",
-    "display_name": "Cat\u00e1logo IA \u2014 Tu directorio de herramientas de Inteligencia Artificial",
+    "display_name": "Catálogo IA — Tu directorio de herramientas de Inteligencia Artificial",
     "submit_url": "https://catalogo-ia.com/enviar-herramienta",
     "supported_niches": [
       "ai",
@@ -1430,7 +1414,7 @@
   },
   {
     "domain": "mcphunter.com",
-    "display_name": "MCP Hunter \u2014 Find the right MCP server. Fast.",
+    "display_name": "MCP Hunter — Find the right MCP server. Fast.",
     "submit_url": "https://www.mcphunter.com/submit",
     "supported_niches": [
       "agents",
@@ -1447,7 +1431,7 @@
   },
   {
     "domain": "claudecode.directory",
-    "display_name": "Koi Pond: Claude Code \u00b7 claudecode.directory",
+    "display_name": "Koi Pond: Claude Code · claudecode.directory",
     "submit_url": "https://claudecode.directory/submit",
     "supported_niches": [
       "ai",
@@ -1463,7 +1447,7 @@
   },
   {
     "domain": "mcpdir.dev",
-    "display_name": "MCP Hub \u2014 The Largest Open MCP Server Directory",
+    "display_name": "MCP Hub — The Largest Open MCP Server Directory",
     "submit_url": "https://mcpdir.dev/submit",
     "supported_niches": [
       "ai",
@@ -1511,7 +1495,7 @@
   },
   {
     "domain": "ai101.tools",
-    "display_name": "ai101.tools \u00b7 AI of the Day",
+    "display_name": "ai101.tools · AI of the Day",
     "submit_url": "https://ai101.tools/submit",
     "supported_niches": [
       "agents",
@@ -1544,7 +1528,7 @@
   },
   {
     "domain": "listoolai.com",
-    "display_name": "ListoolAI \u2013 D\u00e9couvrez et choisissez les meilleurs outils IA",
+    "display_name": "ListoolAI – Découvrez et choisissez les meilleurs outils IA",
     "submit_url": "https://listoolai.com/submit",
     "supported_niches": [
       "ai",
@@ -1577,7 +1561,7 @@
   },
   {
     "domain": "topairepos.com",
-    "display_name": "Top AI Repos \u2014 open-source AI repositories, ranked",
+    "display_name": "Top AI Repos — open-source AI repositories, ranked",
     "submit_url": "https://topairepos.com/submit",
     "supported_niches": [
       "ai",
@@ -1610,7 +1594,7 @@
   },
   {
     "domain": "themcpindex.com",
-    "display_name": "MCP Index \u2014 a directory that checks its own links",
+    "display_name": "MCP Index — a directory that checks its own links",
     "submit_url": "https://themcpindex.com/submit",
     "supported_niches": [
       "ai",
@@ -1643,7 +1627,7 @@
   },
   {
     "domain": "tools-hub.sweetai.work",
-    "display_name": "Tools Hub \u2014 Discover the Best Tools, Organized by Category",
+    "display_name": "Tools Hub — Discover the Best Tools, Organized by Category",
     "submit_url": "https://tools-hub.sweetai.work/submit",
     "supported_niches": [
       "ai",
@@ -1659,7 +1643,7 @@
   },
   {
     "domain": "genaihub.net",
-    "display_name": "GenAiHub \u2014 AI Agents, LLMs, MCP Servers & Tools Director",
+    "display_name": "GenAiHub — AI Agents, LLMs, MCP Servers & Tools Director",
     "submit_url": "https://genaihub.net/submit",
     "supported_niches": [
       "agents",
@@ -1758,7 +1742,7 @@
   },
   {
     "domain": "dshlearn.com",
-    "display_name": "DeepSeek Harness Tutorials, Plugins & MCP Guide \u2014 DSH Learn",
+    "display_name": "DeepSeek Harness Tutorials, Plugins & MCP Guide — DSH Learn",
     "submit_url": "https://dshlearn.com/submit",
     "supported_niches": [
       "ai",
@@ -1774,7 +1758,7 @@
   },
   {
     "domain": "mcpagentsmarket.com",
-    "display_name": "MCP Agents Market \u2014 MCP Servers, Skills, Plugins & Agents",
+    "display_name": "MCP Agents Market — MCP Servers, Skills, Plugins & Agents",
     "submit_url": "https://mcpagentsmarket.com/submit",
     "supported_niches": [
       "agents",
@@ -1791,7 +1775,7 @@
   },
   {
     "domain": "mcpcatalog.dev",
-    "display_name": "MCP Catalog \u2014 The directory of MCP servers for Claude, Cursor, and AI coding too",
+    "display_name": "MCP Catalog — The directory of MCP servers for Claude, Cursor, and AI coding too",
     "submit_url": "https://mcpcatalog.dev/submit",
     "supported_niches": [
       "ai",
@@ -1807,7 +1791,7 @@
   },
   {
     "domain": "mcpdirectory.org",
-    "display_name": "MCP Directory \u2014 official MCP servers for Cursor and Claude",
+    "display_name": "MCP Directory — official MCP servers for Cursor and Claude",
     "submit_url": "https://mcpdirectory.org/submit",
     "supported_niches": [
       "ai",
@@ -1871,7 +1855,7 @@
   },
   {
     "domain": "promcpservers.com",
-    "display_name": "Pro MCP Servers \u2014 MCP Server Directory & Model Context Protocol Registry",
+    "display_name": "Pro MCP Servers — MCP Server Directory & Model Context Protocol Registry",
     "submit_url": "https://promcpservers.com/submit",
     "supported_niches": [
       "ai",

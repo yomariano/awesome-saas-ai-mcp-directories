@@ -1,23 +1,22 @@
 {
-  "generated_at": "2026-12-18T20:24:24Z",
+  "generated_at": "2026-12-19T15:00:00Z",
   "source_url": "https://climbdr.com/directories",
   "methodology_url": "https://climbdr.com/blog/1500-saas-directories-dofollow-study-2026",
   "authority_metric": "Authority Score (DataForSEO)",
-  "total_active_directories": 1500,
-  "verified_dofollow_count": 246,
-  "verified_dofollow_pct": 16.4,
-  "dataforseo_enriched_count": 1496,
-  "avg_authority_score": 15.9,
-  "max_authority_score": 92.6,
-  "no_account_required_count": 1194,
-  "auto_otp_email_count": 213,
+  "total_active_directories": 1476,
+  "verified_dofollow_count": 241,
+  "verified_dofollow_pct": 16.3,
+  "verified_dofollow_max_authority_score": 58.4,
+  "mcp_max_authority_score": 59.3,
+  "no_account_required_count": 1179,
+  "auto_otp_email_count": 209,
   "niches": {
-    "saas": 771,
-    "startup": 768,
-    "developer": 725,
-    "ai": 708,
+    "saas": 751,
+    "startup": 748,
+    "developer": 705,
+    "ai": 701,
     "agents": 229,
-    "mcp": 117
+    "mcp": 116
   },
   "founder_deployments": [
     {
@@ -38,7 +37,7 @@
     },
     {
       "domain": "unrust.dev",
-      "niche": "DevTools / Rust OSS",
+      "niche": "AI-Era Developer Coding-Fluency & Skill-Practice Platform",
       "accepted": 711,
       "live_public": 254,
       "verified_dofollow": 134,
