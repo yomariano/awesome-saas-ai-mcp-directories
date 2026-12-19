@@ -1,12 +1,9 @@
 domain,display_name,submit_url,supported_niches,known_dofollow,requires_account,requires_email_activation,authority_score,authority_source,traffic_rank,metrics_enriched_date
-gumroad.com,https://gumroad.com,https://gumroad.com/pricing,developer|general|saas|software|startup,True,False,False,63.4,dataforseo,,2026-12-17
-modelcontextprotocol.io,What is the Model Context Protocol (MCP)? - Model Context Protocol,https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro,ai|mcp,True,False,False,59.1,dataforseo,,2026-12-17
 saashub.com,SaaSHub,https://www.saashub.com/services/submit,developer|general|saas|software|startup,True,False,False,58.4,dataforseo,,2026-12-17
 registry.modelcontextprotocol.io,Official MCP Registry,https://registry.modelcontextprotocol.io/,ai|mcp,True,False,False,57.1,dataforseo,,2026-12-17
 beacons.ai,Beacons,https://beacons.ai/,developer|general|saas|software|startup,True,False,False,55.5,dataforseo,,2026-12-17
 posteezy.com,Posteezy | Post & Share with No Login,https://posteezy.com/,developer|general|saas|software|startup,True,False,False,54.4,dataforseo,,2026-12-17
 bio.site,Bio Sites,https://bio.site/biosites,developer|general|saas|software|startup,True,False,False,54.2,dataforseo,,2026-12-17
-site123.com,site123.com,https://www.site123.com/pricing,developer|general|saas|software|startup,True,False,False,50.3,dataforseo,,2026-12-17
 linkcentre.com,LinkCentre - Web Directory Since 1996,https://www.linkcentre.com/addurl/,developer|general|saas|software|startup,True,True,True,46.4,dataforseo,,2026-12-17
 trylaunch.ai,Launch (TryLaunch),https://trylaunch.ai,developer|general|saas|software|startup,True,False,False,45.0,dataforseo,,2026-12-17
 viberank.dev,Viberank: Submit Your App & Boost Its Visibility Today,https://viberank.dev/,developer|general|saas|software|startup,True,True,True,43.6,dataforseo,,2026-12-17
@@ -37,7 +34,6 @@ webapps.directory,Submit a web app — free or Fast-Track — Web Apps Directory
 sideprojects.net,SideProjects,https://sideprojects.net/projects/submit,developer|general|saas|software|startup,True,False,False,31.0,dataforseo,,2026-12-17
 coderlegion.com,Recent posts - Coder Legion,https://coderlegion.com/launches,developer|general|saas|software|startup,True,False,False,30.8,dataforseo,,2026-12-17
 dirs.cc,"Discover Best Tools, Products and Websites - Dirs.cc",https://dirs.cc/submit,developer|general|saas|software|startup,True,False,False,30.8,dataforseo,,2026-12-17
-freewebmarks.com,Best Social Bookmarking Sites 2021,https://freewebmarks.com/submit,developer|general|saas|software|startup,True,False,False,30.8,dataforseo,,2026-12-17
 pwamart.com,pwamart: the app store for web apps,https://pwamart.com/,saas|software|startup,True,True,True,30.8,dataforseo,,2026-12-17
 businessmcp.com,AI Marketing & Sales Automation Platform — BusinessMCP,https://businessmcp.com/mcp-servers/submit,ai|mcp,True,False,False,30.7,dataforseo,,2026-12-17
 dealmyapp.com,"DealMyApp — Discover, showcase, sell, and deal indie apps",https://dealmyapp.com/quicklist,developer|general|saas|software|startup,True,True,True,30.7,dataforseo,,2026-12-17
@@ -149,7 +145,6 @@ aishowcase.online,AI Project Showcase - גלריית פרויקטים שנבנו
 agentaccess.dk,AgentAccess — Danish APIs and data for AI agents,https://agentaccess.dk/submit,developer|general|saas|software|startup,True,False,False,10.6,dataforseo,,2026-12-17
 plugmcp.ai,Submit an MCP server | PlugMCP,https://plugmcp.ai/mcp/submit,ai|mcp,True,False,False,10.6,dataforseo,,2026-12-17
 ailistingo.com,AI Directory Submission Service | Boost SEO Fast,http://ailistingo.com/add-listing,developer|general|saas|software|startup,True,False,False,10.5,dataforseo,,2026-12-17
-allofalpha.com,Research and Educational PDFs in the Alpha Library - AllOfAlpha.com,https://allofalpha.com/register,developer|general|saas|software|startup,True,True,False,10.5,dataforseo,,2026-12-17
 aitoolscover.com,AI Tools Cover - Discover the Best AI Tools,https://aitoolscover.com/submit,agents|ai,True,False,False,10.0,dataforseo,,2026-12-17
 launch-daddy.com,LaunchDaddy - Discover New Products,https://launch-daddy.com/submit,developer|general|saas|software|startup,True,True,True,10.0,dataforseo,,2026-12-17
 withaitools.com,With AI Tools - Discover the Best AI Tools for Every Task,https://www.withaitools.com/submit,ai,True,False,False,9.9,dataforseo,,2026-12-17

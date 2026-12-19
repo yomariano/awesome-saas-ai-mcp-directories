@@ -1,40 +1,5 @@
 [
   {
-    "domain": "gumroad.com",
-    "display_name": "https://gumroad.com",
-    "submit_url": "https://gumroad.com/pricing",
-    "supported_niches": [
-      "developer",
-      "general",
-      "saas",
-      "software",
-      "startup"
-    ],
-    "known_dofollow": true,
-    "requires_account": false,
-    "requires_email_activation": false,
-    "authority_score": 63.4,
-    "authority_source": "dataforseo",
-    "traffic_rank": null,
-    "metrics_enriched_date": "2026-12-17"
-  },
-  {
-    "domain": "modelcontextprotocol.io",
-    "display_name": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
-    "submit_url": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
-    "supported_niches": [
-      "ai",
-      "mcp"
-    ],
-    "known_dofollow": true,
-    "requires_account": false,
-    "requires_email_activation": false,
-    "authority_score": 59.1,
-    "authority_source": "dataforseo",
-    "traffic_rank": null,
-    "metrics_enriched_date": "2026-12-17"
-  },
-  {
     "domain": "saashub.com",
     "display_name": "SaaSHub",
     "submit_url": "https://www.saashub.com/services/submit",
@@ -127,25 +92,6 @@
     "metrics_enriched_date": "2026-12-17"
   },
   {
-    "domain": "site123.com",
-    "display_name": "site123.com",
-    "submit_url": "https://www.site123.com/pricing",
-    "supported_niches": [
-      "developer",
-      "general",
-      "saas",
-      "software",
-      "startup"
-    ],
-    "known_dofollow": true,
-    "requires_account": false,
-    "requires_email_activation": false,
-    "authority_score": 50.3,
-    "authority_source": "dataforseo",
-    "traffic_rank": null,
-    "metrics_enriched_date": "2026-12-17"
-  },
-  {
     "domain": "linkcentre.com",
     "display_name": "LinkCentre - Web Directory Since 1996",
     "submit_url": "https://www.linkcentre.com/addurl/",
@@ -204,7 +150,7 @@
   },
   {
     "domain": "launchfree.io",
-    "display_name": "LaunchFree.io \u2014 Free Product Launch Directory",
+    "display_name": "LaunchFree.io — Free Product Launch Directory",
     "submit_url": "https://launchfree.io/submit.html",
     "supported_niches": [
       "developer",
@@ -238,7 +184,7 @@
   },
   {
     "domain": "listedstartups.com",
-    "display_name": "Listed Startups \u00b7 Open directory of companies, products, accelerators, programs,",
+    "display_name": "Listed Startups · Open directory of companies, products, accelerators, programs,",
     "submit_url": "https://listedstartups.com/submit",
     "supported_niches": [
       "developer",
@@ -314,7 +260,7 @@
   },
   {
     "domain": "nothumansearch.ai",
-    "display_name": "Not Human Search \u2014 Is Your Site Visible to AI Agents? Agent-Readiness Search & S",
+    "display_name": "Not Human Search — Is Your Site Visible to AI Agents? Agent-Readiness Search & S",
     "submit_url": "https://nothumansearch.ai/submit",
     "supported_niches": [
       "developer",
@@ -333,7 +279,7 @@
   },
   {
     "domain": "2ai.tools",
-    "display_name": "2AI Tools \u2014 AI \u5de5\u5177\u5bfc\u822a | AI \u5bfc\u822a\u7ad9 | \u9009 AI \u5de5\u5177\uff0c\u4e0a 2AI",
+    "display_name": "2AI Tools — AI 工具导航 | AI 导航站 | 选 AI 工具，上 2AI",
     "submit_url": "https://2ai.tools/submit-tool",
     "supported_niches": [
       "ai",
@@ -434,7 +380,7 @@
   },
   {
     "domain": "tryrocket.ai",
-    "display_name": "Rocket \u2014 The open app platform",
+    "display_name": "Rocket — The open app platform",
     "submit_url": "https://tryrocket.ai/submit",
     "supported_niches": [
       "developer",
@@ -503,7 +449,7 @@
   },
   {
     "domain": "vibecafe.ai",
-    "display_name": "\u53d1\u5e03\u4f5c\u54c1 | VibeCaf\u00e9",
+    "display_name": "发布作品 | VibeCafé",
     "submit_url": "https://vibecafe.ai/products/new",
     "supported_niches": [
       "developer",
@@ -522,7 +468,7 @@
   },
   {
     "domain": "aitoolscapital.com",
-    "display_name": "AI Tools Capital \u2014 The Live Leaderboard for AI Tools (2026)",
+    "display_name": "AI Tools Capital — The Live Leaderboard for AI Tools (2026)",
     "submit_url": "https://aitoolscapital.com/submit-tool",
     "supported_niches": [
       "agents",
@@ -595,7 +541,7 @@
   },
   {
     "domain": "agents.net",
-    "display_name": "Vend API Merchant \u2014 Developer Tools Agent | Agents.NET",
+    "display_name": "Vend API Merchant — Developer Tools Agent | Agents.NET",
     "submit_url": "https://agents.net/directory/244",
     "supported_niches": [
       "agents",
@@ -611,7 +557,7 @@
   },
   {
     "domain": "webapps.directory",
-    "display_name": "Submit a web app \u2014 free or Fast-Track \u2014 Web Apps Directory",
+    "display_name": "Submit a web app — free or Fast-Track — Web Apps Directory",
     "submit_url": "https://webapps.directory/submit",
     "supported_niches": [
       "developer",
@@ -686,25 +632,6 @@
     "metrics_enriched_date": "2026-12-17"
   },
   {
-    "domain": "freewebmarks.com",
-    "display_name": "Best Social Bookmarking Sites 2021",
-    "submit_url": "https://freewebmarks.com/submit",
-    "supported_niches": [
-      "developer",
-      "general",
-      "saas",
-      "software",
-      "startup"
-    ],
-    "known_dofollow": true,
-    "requires_account": false,
-    "requires_email_activation": false,
-    "authority_score": 30.8,
-    "authority_source": "dataforseo",
-    "traffic_rank": null,
-    "metrics_enriched_date": "2026-12-17"
-  },
-  {
     "domain": "pwamart.com",
     "display_name": "pwamart: the app store for web apps",
     "submit_url": "https://pwamart.com/",
@@ -723,7 +650,7 @@
   },
   {
     "domain": "businessmcp.com",
-    "display_name": "AI Marketing & Sales Automation Platform \u2014 BusinessMCP",
+    "display_name": "AI Marketing & Sales Automation Platform — BusinessMCP",
     "submit_url": "https://businessmcp.com/mcp-servers/submit",
     "supported_niches": [
       "ai",
@@ -739,7 +666,7 @@
   },
   {
     "domain": "dealmyapp.com",
-    "display_name": "DealMyApp \u2014 Discover, showcase, sell, and deal indie apps",
+    "display_name": "DealMyApp — Discover, showcase, sell, and deal indie apps",
     "submit_url": "https://dealmyapp.com/quicklist",
     "supported_niches": [
       "developer",
@@ -792,7 +719,7 @@
   },
   {
     "domain": "pwa.directory",
-    "display_name": "Submit your PWA \u2014 free or Fast-Track review \u2014 PWA Directory",
+    "display_name": "Submit your PWA — free or Fast-Track review — PWA Directory",
     "submit_url": "https://pwa.directory/submit",
     "supported_niches": [
       "developer"
@@ -826,7 +753,7 @@
   },
   {
     "domain": "maarket.ai",
-    "display_name": "Maarket \u2014 Discover the best software & AI tools for modern teams",
+    "display_name": "Maarket — Discover the best software & AI tools for modern teams",
     "submit_url": "https://maarket.ai/submit",
     "supported_niches": [
       "saas",
@@ -843,7 +770,7 @@
   },
   {
     "domain": "citablehub.com",
-    "display_name": "CitableHub \u2014 The Free AI-Readable Software Directory",
+    "display_name": "CitableHub — The Free AI-Readable Software Directory",
     "submit_url": "https://citablehub.com/",
     "supported_niches": [
       "saas",
@@ -876,7 +803,7 @@
   },
   {
     "domain": "wishgram.xyz",
-    "display_name": "Journal16 \u2014 A Web Directory of 831 Working Sites",
+    "display_name": "Journal16 — A Web Directory of 831 Working Sites",
     "submit_url": "https://wishgram.xyz",
     "supported_niches": [
       "developer",
@@ -895,7 +822,7 @@
   },
   {
     "domain": "waywuygan.xyz",
-    "display_name": "Thicket \u2014 A Curated Web Index",
+    "display_name": "Thicket — A Curated Web Index",
     "submit_url": "https://waywuygan.xyz/",
     "supported_niches": [
       "developer",
@@ -962,7 +889,7 @@
   },
   {
     "domain": "buildshipper.com",
-    "display_name": "Launch your product. Get real clicks this week. \u00b7 BuildShipper",
+    "display_name": "Launch your product. Get real clicks this week. · BuildShipper",
     "submit_url": "https://buildshipper.com/submit",
     "supported_niches": [
       "developer",
@@ -1233,7 +1160,7 @@
   },
   {
     "domain": "junkstartups.com",
-    "display_name": "Submit Your Startup \u2014 LaunchPad \u2014 JunkStartups",
+    "display_name": "Submit Your Startup — LaunchPad — JunkStartups",
     "submit_url": "https://junkstartups.com/submit",
     "supported_niches": [
       "developer",
@@ -1309,7 +1236,7 @@
   },
   {
     "domain": "toptool.io",
-    "display_name": "TopTool \u2014 Software and alternatives, reviewed by a person",
+    "display_name": "TopTool — Software and alternatives, reviewed by a person",
     "submit_url": "https://toptool.io/submit",
     "supported_niches": [
       "developer",
@@ -1328,7 +1255,7 @@
   },
   {
     "domain": "freesaaslist.com",
-    "display_name": "SaaSList \u2014 SaaS and mobile app directory \u00b7 List for free",
+    "display_name": "SaaSList — SaaS and mobile app directory · List for free",
     "submit_url": "https://freesaaslist.com/en/submit",
     "supported_niches": [
       "developer",
@@ -1385,7 +1312,7 @@
   },
   {
     "domain": "ordalin.com",
-    "display_name": "Ordalin \u2014 find the right AI tool for the job",
+    "display_name": "Ordalin — find the right AI tool for the job",
     "submit_url": "https://ordalin.com/submit",
     "supported_niches": [
       "ai"
@@ -1400,7 +1327,7 @@
   },
   {
     "domain": "402registry.com",
-    "display_name": "402registry \u2014 does an AI agent actually see your site?",
+    "display_name": "402registry — does an AI agent actually see your site?",
     "submit_url": "https://402registry.com/",
     "supported_niches": [
       "developer",
@@ -1473,7 +1400,7 @@
   },
   {
     "domain": "everlist.dev",
-    "display_name": "EverList \u2014 Discoverability infrastructure for the AI era",
+    "display_name": "EverList — Discoverability infrastructure for the AI era",
     "submit_url": "https://everlist.dev/submit",
     "supported_niches": [
       "developer",
@@ -1511,7 +1438,7 @@
   },
   {
     "domain": "alchemistai.cc",
-    "display_name": "Log In \u2014 AlchemistAI",
+    "display_name": "Log In — AlchemistAI",
     "submit_url": "https://alchemistai.cc/auth/login.php?redirect=https%3A%2F%2Falchemistai.cc%2Fseller%2Fadd-product.php",
     "supported_niches": [
       "agents",
@@ -1527,7 +1454,7 @@
   },
   {
     "domain": "realtest.org",
-    "display_name": "Browser Benchmark Companion & Tool Comparison Platform \u2014 RealTest",
+    "display_name": "Browser Benchmark Companion & Tool Comparison Platform — RealTest",
     "submit_url": "https://realtest.org/submit/",
     "supported_niches": [
       "developer",
@@ -1558,7 +1485,7 @@
   },
   {
     "domain": "launchspot.ai",
-    "display_name": "LaunchSpot.ai \u2014 Launch your product to 140+ directories. | LaunchSpot",
+    "display_name": "LaunchSpot.ai — Launch your product to 140+ directories. | LaunchSpot",
     "submit_url": "https://www.launchspot.ai/app/submit",
     "supported_niches": [
       "saas",
@@ -1575,7 +1502,7 @@
   },
   {
     "domain": "llmstxt.info",
-    "display_name": "Im llms.txt Verzeichnis eintragen \u00b7 llmstxt.info",
+    "display_name": "Im llms.txt Verzeichnis eintragen · llmstxt.info",
     "submit_url": "https://llmstxt.info/submit/",
     "supported_niches": [
       "developer",
@@ -1610,7 +1537,7 @@
   },
   {
     "domain": "youraitoolshop.com",
-    "display_name": "YourAIToolShop \u2014 Find the Right AI Tool Before Your Competitors Do",
+    "display_name": "YourAIToolShop — Find the Right AI Tool Before Your Competitors Do",
     "submit_url": "https://www.youraitoolshop.com/submit",
     "supported_niches": [
       "ai"
@@ -1839,7 +1766,7 @@
   },
   {
     "domain": "aiautomators.io",
-    "display_name": "AI Automators \u2014 Find AI Automation Agencies, Consultants & Freelancers",
+    "display_name": "AI Automators — Find AI Automation Agencies, Consultants & Freelancers",
     "submit_url": "https://aiautomators.io/submit",
     "supported_niches": [
       "developer",
@@ -1916,7 +1843,7 @@
   },
   {
     "domain": "aikendra.com",
-    "display_name": "AI Kendra \u2014 Discover AI Tools & Open Source",
+    "display_name": "AI Kendra — Discover AI Tools & Open Source",
     "submit_url": "https://aikendra.com/submit",
     "supported_niches": [
       "ai"
@@ -2091,7 +2018,7 @@
   },
   {
     "domain": "makeroo.app",
-    "display_name": "Submit your product from your AI agent (MCP server) \u2014 Makeroo",
+    "display_name": "Submit your product from your AI agent (MCP server) — Makeroo",
     "submit_url": "https://makeroo.app/submit",
     "supported_niches": [
       "developer",
@@ -2148,7 +2075,7 @@
   },
   {
     "domain": "krawlup.com",
-    "display_name": "krawlup \u00b7 AI Visibility: What Do the AIs Say About Your Site?",
+    "display_name": "krawlup · AI Visibility: What Do the AIs Say About Your Site?",
     "submit_url": "https://krawlup.com/submit",
     "supported_niches": [
       "saas",
@@ -2253,7 +2180,7 @@
   },
   {
     "domain": "weeklylaunches.com",
-    "display_name": "Weekly Launches \u2014 Discover what founders are launching this week",
+    "display_name": "Weekly Launches — Discover what founders are launching this week",
     "submit_url": "https://weeklylaunches.com/new/product",
     "supported_niches": [
       "developer",
@@ -2304,7 +2231,7 @@
   },
   {
     "domain": "appbuildersph.com",
-    "display_name": "Abakada.org \u2014 Free digital tools for learning anywhere \u00b7 App Builders PH",
+    "display_name": "Abakada.org — Free digital tools for learning anywhere · App Builders PH",
     "submit_url": "https://appbuildersph.com/submit",
     "supported_niches": [
       "developer",
@@ -2323,7 +2250,7 @@
   },
   {
     "domain": "vibecodedit.com",
-    "display_name": "Vibe Coded It \u2014 Launch your vibe coded startup in under a minute",
+    "display_name": "Vibe Coded It — Launch your vibe coded startup in under a minute",
     "submit_url": "https://vibecodedit.com/submit",
     "supported_niches": [
       "developer",
@@ -2408,7 +2335,7 @@
   },
   {
     "domain": "indihunt.in",
-    "display_name": "IndiHunt \u2014 Discover & Launch the Best New Products",
+    "display_name": "IndiHunt — Discover & Launch the Best New Products",
     "submit_url": "https://indihunt.in/new",
     "supported_niches": [
       "ai",
@@ -2477,7 +2404,7 @@
   },
   {
     "domain": "nutsgrowth.com",
-    "display_name": "Startup directory & honest SaaS reviews \u2013 NutsGrowth",
+    "display_name": "Startup directory & honest SaaS reviews – NutsGrowth",
     "submit_url": "https://nutsgrowth.com/submit",
     "supported_niches": [
       "developer",
@@ -2588,7 +2515,7 @@
   },
   {
     "domain": "sidedock.io",
-    "display_name": "Sidedock \u2014 AI\u00b7\uc0ac\uc774\ub4dc \ud504\ub85c\uc81d\ud2b8 \ubc1c\uacac \ud50c\ub7ab\ud3fc",
+    "display_name": "Sidedock — AI·사이드 프로젝트 발견 플랫폼",
     "submit_url": "https://sidedock.io/submit",
     "supported_niches": [
       "developer",
@@ -2607,7 +2534,7 @@
   },
   {
     "domain": "aishowcase.online",
-    "display_name": "AI Project Showcase - \u05d2\u05dc\u05e8\u05d9\u05d9\u05ea \u05e4\u05e8\u05d5\u05d9\u05e7\u05d8\u05d9\u05dd \u05e9\u05e0\u05d1\u05e0\u05d5 \u05e2\u05dd \u05d1\u05d9\u05e0\u05d4 \u05de\u05dc\u05d0\u05db\u05d5\u05ea\u05d9\u05ea",
+    "display_name": "AI Project Showcase - גלריית פרויקטים שנבנו עם בינה מלאכותית",
     "submit_url": "https://aishowcase.online/add",
     "supported_niches": [
       "agents",
@@ -2623,7 +2550,7 @@
   },
   {
     "domain": "agentaccess.dk",
-    "display_name": "AgentAccess \u2014 Danish APIs and data for AI agents",
+    "display_name": "AgentAccess — Danish APIs and data for AI agents",
     "submit_url": "https://agentaccess.dk/submit",
     "supported_niches": [
       "developer",
@@ -2669,25 +2596,6 @@
     ],
     "known_dofollow": true,
     "requires_account": false,
-    "requires_email_activation": false,
-    "authority_score": 10.5,
-    "authority_source": "dataforseo",
-    "traffic_rank": null,
-    "metrics_enriched_date": "2026-12-17"
-  },
-  {
-    "domain": "allofalpha.com",
-    "display_name": "Research and Educational PDFs in the Alpha Library - AllOfAlpha.com",
-    "submit_url": "https://allofalpha.com/register",
-    "supported_niches": [
-      "developer",
-      "general",
-      "saas",
-      "software",
-      "startup"
-    ],
-    "known_dofollow": true,
-    "requires_account": true,
     "requires_email_activation": false,
     "authority_score": 10.5,
     "authority_source": "dataforseo",
@@ -2746,7 +2654,7 @@
   },
   {
     "domain": "aiworkflows.tools",
-    "display_name": "AI Workflows \u2013 Step-by-Step Guides for Every Creative Goal | AI Workflows",
+    "display_name": "AI Workflows – Step-by-Step Guides for Every Creative Goal | AI Workflows",
     "submit_url": "https://aiworkflows.tools/submit",
     "supported_niches": [
       "ai"
@@ -2777,7 +2685,7 @@
   },
   {
     "domain": "buildstacktools.com",
-    "display_name": "Build Stack Tools \u2014 AI tools for builders",
+    "display_name": "Build Stack Tools — AI tools for builders",
     "submit_url": "https://buildstacktools.com/submit.html",
     "supported_niches": [
       "ai",
@@ -2793,7 +2701,7 @@
   },
   {
     "domain": "get-seen.live",
-    "display_name": "get-seen.live \u2014 The free launch board ranked by clicks.",
+    "display_name": "get-seen.live — The free launch board ranked by clicks.",
     "submit_url": "https://get-seen.live/submit",
     "supported_niches": [
       "developer",
@@ -2882,7 +2790,7 @@
   },
   {
     "domain": "harness-hub.org",
-    "display_name": "Harness Hub \u2014 the agentic harness engineering directory",
+    "display_name": "Harness Hub — the agentic harness engineering directory",
     "submit_url": "https://harness-hub.org/submit",
     "supported_niches": [
       "agents",
@@ -3061,7 +2969,7 @@
   },
   {
     "domain": "hlist.cc",
-    "display_name": "HList \u2014 The Honest List of AI Tools",
+    "display_name": "HList — The Honest List of AI Tools",
     "submit_url": "https://hlist.cc/submit/",
     "supported_niches": [
       "ai"
@@ -3076,7 +2984,7 @@
   },
   {
     "domain": "productnest.online",
-    "display_name": "ProductNest \u2014 Launch Your Product to the World",
+    "display_name": "ProductNest — Launch Your Product to the World",
     "submit_url": "https://productnest.online/",
     "supported_niches": [
       "developer",
@@ -3095,7 +3003,7 @@
   },
   {
     "domain": "thistool.com",
-    "display_name": "ThisTool \u2013 Discover the Best AI & Web Tools",
+    "display_name": "ThisTool – Discover the Best AI & Web Tools",
     "submit_url": "https://thistool.com/submit",
     "supported_niches": [
       "developer",
@@ -3133,7 +3041,7 @@
   },
   {
     "domain": "appboard.xyz",
-    "display_name": "Appboard \u2014 Leaderboard for Developer Tools & AI Products",
+    "display_name": "Appboard — Leaderboard for Developer Tools & AI Products",
     "submit_url": "https://appboard.xyz/apps/submit",
     "supported_niches": [
       "developer",
@@ -3152,7 +3060,7 @@
   },
   {
     "domain": "mcpdir.dev",
-    "display_name": "MCP Hub \u2014 The Largest Open MCP Server Directory",
+    "display_name": "MCP Hub — The Largest Open MCP Server Directory",
     "submit_url": "https://mcpdir.dev/submit",
     "supported_niches": [
       "ai",
@@ -3242,7 +3150,7 @@
   },
   {
     "domain": "astrodiscover.ai.studio",
-    "display_name": "Astro Discover \u2013 Best AI Tools, Software & Startups Directory",
+    "display_name": "Astro Discover – Best AI Tools, Software & Startups Directory",
     "submit_url": "https://astrodiscover.ai.studio/submit",
     "supported_niches": [
       "ai",
@@ -3281,7 +3189,7 @@
   },
   {
     "domain": "aiagents.org",
-    "display_name": "Submit \u00b7 aiagents.org",
+    "display_name": "Submit · aiagents.org",
     "submit_url": "https://aiagents.org/submit",
     "supported_niches": [
       "ai"
@@ -3354,7 +3262,7 @@
   },
   {
     "domain": "indieraiders.com",
-    "display_name": "\uad6d\ub0b4 \uc778\ub514 \uc11c\ube44\uc2a4\u00b7AI \ub3c4\uad6c\u00b7\uac1c\ubc1c \ub3c4\uad6c \ubc1c\uacac | Indie Raiders",
+    "display_name": "국내 인디 서비스·AI 도구·개발 도구 발견 | Indie Raiders",
     "submit_url": "https://indieraiders.com/submit",
     "supported_niches": [
       "developer",
@@ -3392,7 +3300,7 @@
   },
   {
     "domain": "cphaihub.com",
-    "display_name": "Copenhagen AI Hub \u2014 AI Events, Jobs, Startups & News | CPH AI Hub",
+    "display_name": "Copenhagen AI Hub — AI Events, Jobs, Startups & News | CPH AI Hub",
     "submit_url": "https://cphaihub.com/projects/new",
     "supported_niches": [
       "ai"
@@ -3530,7 +3438,7 @@
   },
   {
     "domain": "launchradar.se",
-    "display_name": "LaunchRadar \u2014 Find the right European software for your business.",
+    "display_name": "LaunchRadar — Find the right European software for your business.",
     "submit_url": "https://launchradar.se/en/submit",
     "supported_niches": [
       "developer",
@@ -3583,7 +3491,7 @@
   },
   {
     "domain": "makerrelay.com",
-    "display_name": "MakerRelay \u2013 Discover AI tools, Claude skills & dev apps",
+    "display_name": "MakerRelay – Discover AI tools, Claude skills & dev apps",
     "submit_url": "https://makerrelay.com/submit",
     "supported_niches": [
       "ai"
@@ -3617,7 +3525,7 @@
   },
   {
     "domain": "agentfolio.online",
-    "display_name": "AgentFolio \u2014 Get Your AI Agent Discovered",
+    "display_name": "AgentFolio — Get Your AI Agent Discovered",
     "submit_url": "https://agentfolio.online/submit",
     "supported_niches": [
       "agents",
@@ -3748,7 +3656,7 @@
   },
   {
     "domain": "ar.develif.com",
-    "display_name": "DevElif | \u0631\u0648\u0627\u0628\u0637 \u062e\u0644\u0641\u064a\u0629 \u062f\u0648\u0641\u0644\u0648 \u0645\u062c\u0627\u0646\u064a\u0629 \u0648\u0646\u0634\u0631 \u0641\u0648\u0631\u064a",
+    "display_name": "DevElif | روابط خلفية دوفلو مجانية ونشر فوري",
     "submit_url": "https://ar.develif.com/add",
     "supported_niches": [
       "developer",
@@ -3767,7 +3675,7 @@
   },
   {
     "domain": "arkaiv.id",
-    "display_name": "Kirim SaaS \u2014 Arkaiv.id",
+    "display_name": "Kirim SaaS — Arkaiv.id",
     "submit_url": "https://www.arkaiv.id/submit",
     "supported_niches": [
       "developer",
@@ -3822,7 +3730,7 @@
   },
   {
     "domain": "es.develif.com",
-    "display_name": "DevElif | Backlinks Dofollow Gratis y Publicaci\u00f3n Inmed",
+    "display_name": "DevElif | Backlinks Dofollow Gratis y Publicación Inmed",
     "submit_url": "https://es.develif.com/add",
     "supported_niches": [
       "developer",
@@ -3841,7 +3749,7 @@
   },
   {
     "domain": "firstusers.co",
-    "display_name": "FirstUsers \u2014 Get your first users before you launch",
+    "display_name": "FirstUsers — Get your first users before you launch",
     "submit_url": "https://firstusers.co/submit",
     "supported_niches": [
       "developer",
@@ -3968,7 +3876,7 @@
   },
   {
     "domain": "launchloop.in",
-    "display_name": "Launchloop \u2014 Product Discovery, Beta Testing & Startup Feedback Loops",
+    "display_name": "Launchloop — Product Discovery, Beta Testing & Startup Feedback Loops",
     "submit_url": "https://launchloop.in/products/new",
     "supported_niches": [
       "developer",
@@ -4006,7 +3914,7 @@
   },
   {
     "domain": "makershake.com",
-    "display_name": "MakerShake \u2014 Home for indie makers, vibe coders, weekend shippers",
+    "display_name": "MakerShake — Home for indie makers, vibe coders, weekend shippers",
     "submit_url": "https://makershake.com/submit",
     "supported_niches": [
       "saas",
@@ -4023,7 +3931,7 @@
   },
   {
     "domain": "mcpagentsmarket.com",
-    "display_name": "MCP Agents Market \u2014 MCP Servers, Skills, Plugins & Agents",
+    "display_name": "MCP Agents Market — MCP Servers, Skills, Plugins & Agents",
     "submit_url": "https://mcpagentsmarket.com/submit",
     "supported_niches": [
       "agents",
@@ -4040,7 +3948,7 @@
   },
   {
     "domain": "mcpdirectory.org",
-    "display_name": "MCP Directory \u2014 official MCP servers for Cursor and Claude",
+    "display_name": "MCP Directory — official MCP servers for Cursor and Claude",
     "submit_url": "https://mcpdirectory.org/submit",
     "supported_niches": [
       "ai",
@@ -4104,7 +4012,7 @@
   },
   {
     "domain": "neatlittleapps.com",
-    "display_name": "List your app \u00b7 NeatLittleApps",
+    "display_name": "List your app · NeatLittleApps",
     "submit_url": "https://neatlittleapps.com/submit",
     "supported_niches": [
       "developer",
@@ -4123,7 +4031,7 @@
   },
   {
     "domain": "nextaiscout.co",
-    "display_name": "Next AI Scout \u2014 AI Tools Directory, Reviews & Prompt Resources",
+    "display_name": "Next AI Scout — AI Tools Directory, Reviews & Prompt Resources",
     "submit_url": "https://nextaiscout.co/submit-tool",
     "supported_niches": [
       "ai"
@@ -4138,7 +4046,7 @@
   },
   {
     "domain": "orbitlist.io",
-    "display_name": "Submit your product \u2014 orbitlist.io",
+    "display_name": "Submit your product — orbitlist.io",
     "submit_url": "https://orbitlist.io/submit",
     "supported_niches": [
       "developer",
@@ -4213,7 +4121,7 @@
   },
   {
     "domain": "tasktools.tech",
-    "display_name": "Submit your AI tool \u2014 TaskTools",
+    "display_name": "Submit your AI tool — TaskTools",
     "submit_url": "https://tasktools.tech/submit",
     "supported_niches": [
       "ai"
@@ -4228,7 +4136,7 @@
   },
   {
     "domain": "toolkit-ai.net",
-    "display_name": "Submit a tool \u00b7 AI Directory",
+    "display_name": "Submit a tool · AI Directory",
     "submit_url": "https://toolkit-ai.net/submit",
     "supported_niches": [
       "ai"
@@ -4243,7 +4151,7 @@
   },
   {
     "domain": "toolverse.baby",
-    "display_name": "ToolVerse \u2014 130+ Free Privacy-First Online Tools (No Upload)",
+    "display_name": "ToolVerse — 130+ Free Privacy-First Online Tools (No Upload)",
     "submit_url": "https://toolverse.baby/submit",
     "supported_niches": [
       "saas",
@@ -4279,7 +4187,7 @@
   },
   {
     "domain": "vibedmarket.com",
-    "display_name": "Watch and discover \u2014 Vibed Market",
+    "display_name": "Watch and discover — Vibed Market",
     "submit_url": "https://vibedmarket.com/submit",
     "supported_niches": [
       "developer",
@@ -4298,7 +4206,7 @@
   },
   {
     "domain": "vibehunt.io",
-    "display_name": "VibeHunt \u2014 Launchpad for Vibe Coders",
+    "display_name": "VibeHunt — Launchpad for Vibe Coders",
     "submit_url": "https://vibehunt.io/submit",
     "supported_niches": [
       "developer",
@@ -4336,7 +4244,7 @@
   },
   {
     "domain": "vibespark.co",
-    "display_name": "VibeSpark \u2014 Verified AI Startup Directory",
+    "display_name": "VibeSpark — Verified AI Startup Directory",
     "submit_url": "https://vibespark.co/auth/signin?redirectTo=/submit",
     "supported_niches": [
       "developer",

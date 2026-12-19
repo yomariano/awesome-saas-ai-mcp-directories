@@ -1,6 +1,5 @@
 domain,display_name,submit_url,supported_niches,known_dofollow,requires_account,requires_email_activation,authority_score,authority_source,traffic_rank,metrics_enriched_date
 mcpservers.com,MCP Servers - Model Context Protocol | The #1 MCP Server List,https://mcpservers.com/submit,ai|mcp,False,False,False,59.3,dataforseo,,2026-12-17
-modelcontextprotocol.io,What is the Model Context Protocol (MCP)? - Model Context Protocol,https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro,ai|mcp,True,False,False,59.1,dataforseo,,2026-12-17
 registry.modelcontextprotocol.io,Official MCP Registry,https://registry.modelcontextprotocol.io/,ai|mcp,True,False,False,57.1,dataforseo,,2026-12-17
 glama.ai,Glama,https://glama.ai/,ai|mcp,False,False,False,54.1,dataforseo,,2026-12-17
 mcpstore.co,"MCP Store - Find and Connect to 40,000+ MCP Servers",https://mcpstore.co/submit,ai|mcp,False,True,False,48.3,dataforseo,,2026-12-17
